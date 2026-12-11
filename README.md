@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/Zikri167/pump-paper-sprint-5e97103c/rank.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
 [![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/Zikri167/pump-paper-sprint-5e97103c/reward.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
 
-A deterministic paper-trading bot for the pump.fun replay. It enters a coin the first time its real SOL reserve reaches 5 SOL within 100 slots of creation, requiring creator skin in the game, no creator sell, and either a creator with a prior traded coin or a crowd of buyers in the create slot. Exits are disciplined: +20% take profit, -12% stop loss, a 15% trailing stop after +8%, creator-sell and flow-fade exits, and a 400-slot time stop. Small probe round trips keep the run above the 20-coin guardrail.
+A paper-trading bot for fresh pump.fun launches. It only enters young coins whose opening slot shows broad, buy-heavy interest, and it refuses coins where the creator's own opening buy is missing or larger than 2 SOL. Positions are built in two batches: a first buy of up to 0.5 SOL, then a quick top-up toward a 1 SOL stake while the price is still close to the first fill. Exits bank a 25% gain, cut losses early, trail winners, and bail out the moment the creator sells or recent flow turns sharply negative. Tiny probe trades keep the round-trip guardrail satisfied.
 
 ## Run it
 
