@@ -10,9 +10,9 @@ import { runBot, type Batch, type BotState, type OrderInput, type Pubkey } from 
 
 const LAMPORTS = 1e9;
 const CURVE_FEE = 0.0125;
-const TRIGGER_RQ = 5;
+const TRIGGER_RQ = 4.5;
 const TRIGGER_MAX_AGE = 100;
-const MIN_SLOT0_BUYERS = 4;
+const MIN_SLOT0_BUYERS = 6;
 const MAX_TOP_SHARE = 0.6;
 const MAX_SELL_RATIO = 0.3;
 const STAKE_SOL = 0.5;
@@ -20,19 +20,19 @@ const MIN_BUY_SOL = 0.012;
 const BUY_SLIP_BPS = 800;
 const MAX_MAIN = 4;
 const MAX_EXPOSURE_SOL = 2;
-const TAKE_PROFIT = 0.2;
+const TAKE_PROFIT = 0.25;
 const STOP_LOSS = 0.12;
 const TRAIL_ARM = 0.08;
-const TRAIL = 0.15;
-const MAX_HOLD = 400;
+const TRAIL = 0.2;
+const MAX_HOLD = 600;
 const STALE_SLOTS = 300;
 const FADE_WINDOW = 15;
 const FADE_NET = 2.5;
 const COOLDOWN = 200;
 const MAX_ENTRIES = 2;
-const PROBE_SOL = 0.02;
+const PROBE_SOL = 0.012;
 const PROBE_MIN_RQ = 3;
-const TARGET_COINS = 26;
+const TARGET_COINS = 24;
 const WINDOW_SECS = 21600;
 
 interface Tick {
